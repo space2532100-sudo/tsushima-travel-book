@@ -360,6 +360,72 @@ h1,h2,h3,p{margin:0}
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* ---------- members / N-way split ---------- */
+.member-list{display:flex;flex-wrap:wrap;gap:7px}
+.member-chip{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 11px 0 6px;border-radius:999px;
+  background:#f7f9f6;border:1px solid #e6eae3;font-size:13px;font-weight:700;color:#2f3a34;letter-spacing:-0.02em;
+  max-width:100%}
+.member-chip:active{background:#eef2ec}
+.member-chip .m-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:112px}
+.member-chip .m-pen{width:13px;height:13px;color:#a2aba4;stroke-width:2}
+.m-av{width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;flex:none;
+  font-size:12px;font-weight:800;color:#fff;letter-spacing:0;line-height:1}
+.m-av.c0{background:linear-gradient(160deg,#4b86c4,#2f5f92)}
+.m-av.c1{background:linear-gradient(160deg,#8a72d2,#5f47a8)}
+.m-av.c2{background:linear-gradient(160deg,#d8a24a,#ab7a24)}
+.m-av.c3{background:linear-gradient(160deg,#c9788d,#a4516a)}
+.m-av.c4{background:linear-gradient(160deg,#5f9a7f,#33705a)}
+.member-add{display:inline-flex;align-items:center;gap:5px;height:40px;padding:0 13px;border-radius:999px;
+  border:1px dashed #b7c4ba;background:#fff;color:#31664f;font-size:12.5px;font-weight:700}
+.member-add .ic{width:14px;height:14px;stroke-width:2.2}
+.p-ic.amber{background:#fcf1dd;color:#bd8230}
+.p-ic.rose{background:#fcecef;color:#bd5b73}
+.p-ic.gray{background:#eef0ec;color:#6d7570}
+.p-head .p-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.payer-card.wide{grid-column:1 / -1}
+.s-transfers{position:relative;z-index:1;margin:4px 0 2px}
+.tr-row{display:flex;align-items:center;gap:6px;padding:9px 0;border-top:1px solid rgba(255,255,255,.13)}
+.tr-row:first-child{border-top:0;padding-top:2px}
+.s-transfers .avatar{height:28px;padding:0 10px;font-size:11px}
+.avatar .av-name{display:block;max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tr-amt{margin-left:auto;font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr-amt i{font-style:normal;font-size:.74em;margin-left:2px;opacity:.82}
+.psum-row{display:flex;align-items:center;gap:9px;padding:11px 2px}
+.psum-row + .psum-row{border-top:1px solid #f0f2ee}
+.psum-name{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;min-width:0;letter-spacing:-0.02em}
+.psum-name > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.psum-amt{margin-left:auto;text-align:right;font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;
+  white-space:nowrap;color:#3a423d}
+.psum-amt.plus{color:#1f5a44}
+.psum-amt.minus{color:#b4472f}
+.psum-amt small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;color:#9aa19b}
+.lbl-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.lbl-row .lbl{margin-bottom:0}
+.mini-add{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 9px;border-radius:9px;
+  border:1px dashed #b9c6bc;background:#fff;color:#31664f;font-size:11.5px;font-weight:700;flex:none}
+.mini-add .ic{width:12px;height:12px;stroke-width:2.4}
+.mini-add:active{background:#eef3ee}
+.inline-add{display:flex;gap:6px;margin-top:9px}
+.inline-add[hidden]{display:none}
+.inline-add .input{height:44px;font-size:14px}
+.inline-add .btn-mini{height:44px;flex:none;padding:0 16px}
+.sel-chips{display:flex;flex-wrap:wrap;gap:6px}
+.sel-chip{display:inline-flex;align-items:center;gap:5px;height:40px;padding:0 12px;border-radius:11px;
+  border:1px solid #e2e6e0;background:#fff;font-size:13px;font-weight:600;color:#5f6862;letter-spacing:-0.02em}
+.sel-chip .ic{width:14px;height:14px;stroke-width:2.6;display:none;flex:none}
+.sel-chip.active{background:#e9f2ec;border-color:#9cc1ad;color:#1c5440;font-weight:700}
+.sel-chip.active .ic{display:block}
+.sel-chip.sel-all{border-style:dashed;border-color:#c3cec5;color:#4d6b5c}
+.sel-chip.sel-all.active{border-style:solid}
+.seg.wrap{flex-wrap:wrap}
+.seg.wrap .seg-btn{flex:1 1 calc(50% - 3px);min-width:0;gap:5px}
+.seg-btn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.check-line{display:flex;align-items:flex-start;gap:9px;margin:2px 0 14px;padding:12px 13px;border-radius:12px;
+  background:#f4f8f4;border:1px solid #e2ebe3;font-size:12.5px;line-height:1.5;color:#42514a;font-weight:600}
+.check-line[hidden]{display:none}
+.check-line input{width:18px;height:18px;margin:1px 0 0;accent-color:#2f7359;flex:none}
+#btnMemberDelete{margin-bottom:10px}
+
 @media (min-width:520px){
   body{background:#ebeee9}
   .app{box-shadow:0 0 0 1px #e2e6e0,0 40px 70px -50px rgba(20,40,30,.55)}
@@ -394,6 +460,7 @@ h1,h2,h3,p{margin:0}
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.6 7h14.8"/><path d="M9.6 7V5.3a1.7 1.7 0 0 1 1.7-1.7h1.4a1.7 1.7 0 0 1 1.7 1.7V7"/><path d="M6.6 7l.8 12a2 2 0 0 0 2 1.9h5.2a2 2 0 0 0 2-1.9l.8-12"/></symbol>
   <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20.2 4.2v4.6h-4.6"/></symbol>
   <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M9.4 9.2l2.6 6 2.6-6"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4.6 19.6l4.3-1 9.5-9.5a2.2 2.2 0 0 0-3.1-3.1L5.8 15.5z"/><path d="M13.9 7.5l2.9 2.9"/></symbol>
 </svg>
 
 <div class="app">
@@ -460,11 +527,40 @@ h1,h2,h3,p{margin:0}
       <p class="hint">기본 900원이에요. 지금 환율로 바꾸면 엔화 지출과 정산 금액이 모두 다시 계산돼요.</p>
     </div>
     <div class="field">
+      <p class="lbl">동행 <span class="opt" id="settingsMemberCount">4명</span></p>
+      <div class="member-list" id="settingsMembers"></div>
+      <button class="btn-ghost" data-action="addMember" style="margin-top:9px">+ 동행 추가</button>
+      <p class="hint">여기서 추가·수정한 동행이 여행 홈과 정산에 바로 반영돼요. 지출을 적을 때도 ‘동행 추가’로 그 자리에서 늘릴 수 있어요.</p>
+    </div>
+    <div class="field">
       <p class="lbl">데이터</p>
       <button class="btn-ghost danger" data-action="askReset">초기 데이터로 되돌리기</button>
-      <p class="hint">지금까지 적은 지출이 모두 사라지고 처음 3건으로 돌아가요.</p>
+      <p class="hint">지금까지 적은 지출이 모두 사라지고 동행 4명, 예시 지출 3건으로 돌아가요.</p>
     </div>
     <p class="fine">지출 내역은 이 기기의 브라우저에만 저장돼요.<br>다른 기기와 자동으로 동기화되지는 않아요.</p>
+  </div>
+</div>
+
+<!-- 동행 추가 / 이름 바꾸기 -->
+<div class="sheet-wrap" id="member" aria-hidden="true">
+  <div class="sheet-backdrop" data-action="closeSheet"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="memberTitle">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head">
+      <h3 id="memberTitle">동행 추가</h3>
+      <button class="icon-btn" data-action="closeSheet" aria-label="닫기"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="field">
+      <p class="lbl">이름</p>
+      <input id="fMemberName" class="input" type="text" maxlength="12" placeholder="예) 친구, 형, 동생" autocomplete="off">
+      <p class="hint" id="memberHint"></p>
+    </div>
+    <label class="check-line" id="memberIncludeWrap">
+      <input type="checkbox" id="chkIncludeAll" checked>
+      <span>지금까지 ‘전체 1/N’로 나눈 지출에도 이 동행을 포함할게요</span>
+    </label>
+    <button class="btn-ghost danger" id="btnMemberDelete" data-action="askDeleteMember" hidden>이 동행 삭제</button>
+    <div class="sheet-foot"><button class="btn-primary" id="btnMemberSave" data-action="saveMember">추가</button></div>
   </div>
 </div>
 
@@ -487,16 +583,17 @@ h1,h2,h3,p{margin:0}
 (function(){
   'use strict';
 
-  /* ---------------- data ---------------- */
+  /* ================= constants ================= */
   var STORE_KEY = 'tsushima-travel-book.v1';
+  var OWNER = 'me';
+  var MAX_NAME = 12;
   var TRIP = {
     title: '대마도 이즈하라 여행',
     kicker: 'JAPAN / TSUSHIMA',
     place: '이즈하라 · 미쓰시마',
     days: ['2026-12-06', '2026-12-07'],
     range: '2026.12.06 - 12.07',
-    nights: '1박 2일',
-    people: 2
+    nights: '1박 2일'
   };
   var WD = ['일','월','화','수','목','금','토'];
   var CATS = [
@@ -506,23 +603,32 @@ h1,h2,h3,p{margin:0}
     {key:'쇼핑', icon:'bag',   cls:'rose'},
     {key:'기타', icon:'dots',  cls:'gray'}
   ];
-  var PAYERS = {me:'나', mate:'동행'};
-  var SPLITS = {equal:'반반', me:'나만 부담', mate:'동행만 부담'};
+  var AVCOL = ['blue','purple','amber','rose','gray'];
+
+  function defaultMembers(){
+    return [
+      {id:'me',    name:'나'},
+      {id:'mate1', name:'동행 1'},
+      {id:'mate2', name:'동행 2'},
+      {id:'mate3', name:'동행 3'}
+    ];
+  }
 
   function sampleExpenses(){
     return [
       { id:'s1', date:'2026-12-06', title:'팬스타 쓰시마링크호 왕복', category:'교통',
-        amount:123800, currency:'KRW', payer:'me', split:'equal',
+        amount:123800, currency:'KRW', payer:'me', splitWith:['me'],
         memo:'부산 10:20 → 이즈하라 12:40 / 15:30 → 부산 17:50 · 1층 일반석', createdAt:1 },
       { id:'s2', date:'2026-12-06', title:'도요코인 쓰시마 이즈하라 1박', category:'숙박',
-        amount:7800, currency:'JPY', payer:'me', split:'equal',
-        memo:'조식 포함 · 12/7 체크아웃', createdAt:2 },
+        amount:7800, currency:'JPY', payer:'me', splitWith:['me'],
+        memo:'1인실 · 조식 포함 · 12/7 체크아웃', createdAt:2 },
       { id:'s3', date:'2026-12-06', title:'도요코인 사전 주차비', category:'교통',
-        amount:500, currency:'JPY', payer:'me', split:'equal',
+        amount:500, currency:'JPY', payer:'me', splitWith:['me'],
         memo:'사전 결제', createdAt:3 }
     ];
   }
 
+  /* ================= utils ================= */
   var nf = new Intl.NumberFormat('ko-KR');
   function fmtNum(n){ n = Number(n); if(!isFinite(n)) n = 0; return nf.format(Math.round(n)); }
   function esc(s){
@@ -549,35 +655,82 @@ h1,h2,h3,p{margin:0}
       return a.date < b.date ? -1 : 1;
     });
   }
+  function uid(p){ return p + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+  function cleanName(s){
+    return String(s == null ? '' : s).replace(/\s+/g,' ').trim().slice(0, MAX_NAME);
+  }
+  function initial(name){ return esc(String(name == null ? '' : name).trim().charAt(0) || '?'); }
 
-  /* ---------------- state ---------------- */
+  /* ================= state / migration ================= */
+  function sanitizeMembers(list){
+    var out = [], seen = {};
+    if(Array.isArray(list)){
+      list.forEach(function(m){
+        if(!m || typeof m.id !== 'string') return;
+        var id = m.id.slice(0, 24);
+        var name = cleanName(m.name);
+        if(!name || seen[id]) return;
+        seen[id] = 1;
+        out.push({ id: id, name: name });
+      });
+    }
+    if(!out.length) return defaultMembers();
+    var oi = -1, i;
+    for(i=0;i<out.length;i++) if(out[i].id === OWNER) oi = i;
+    if(oi < 0) out.unshift({ id: OWNER, name: '나' });
+    else if(oi > 0) out.unshift(out.splice(oi,1)[0]);
+    return out;
+  }
+
+  function normalizeExpense(e, ids){
+    var payer = ids.indexOf(e.payer) >= 0 ? e.payer : (ids.indexOf('mate') >= 0 ? 'mate' : OWNER);
+    var sw = null;
+    if(Array.isArray(e.splitWith)){
+      sw = e.splitWith.filter(function(id){ return ids.indexOf(id) >= 0; });
+      var seen = {};
+      sw = sw.filter(function(id){ if(seen[id]) return false; seen[id] = 1; return true; });
+    }else if(e.split === 'me'){
+      sw = ids.indexOf(OWNER) >= 0 ? [OWNER] : [ids[0]];
+    }else if(e.split === 'mate'){
+      sw = ids.indexOf('mate') >= 0 ? ['mate'] : [payer];
+    }else{
+      /* legacy 'equal' — the two original travellers */
+      sw = ids.slice();
+    }
+    if(!sw.length) sw = [payer];
+    return {
+      id: String(e.id || uid('e')),
+      date: e.date,
+      title: e.title,
+      category: e.category || '기타',
+      amount: Math.abs(Number(e.amount)) || 0,
+      currency: e.currency === 'JPY' ? 'JPY' : 'KRW',
+      payer: payer,
+      splitWith: sw,
+      memo: typeof e.memo === 'string' ? e.memo : '',
+      createdAt: Number(e.createdAt) || 0
+    };
+  }
+
   function load(){
-    var base = { rate:900, currency:'KRW', expenses:sampleExpenses() };
+    var base = { rate:900, currency:'KRW', members: defaultMembers(), expenses: sampleExpenses() };
     try{
       var raw = localStorage.getItem(STORE_KEY);
       if(!raw) return base;
       var s = JSON.parse(raw);
       var rate = Number(s.rate);
+      /* legacy 2-person save (no members list) stays as 나 + 동행 1 */
+      var members = Array.isArray(s.members) ? sanitizeMembers(s.members)
+        : [{ id: OWNER, name: '나' }, { id: 'mate', name: '동행 1' }];
+      var ids = members.map(function(m){ return m.id; });
       var list = Array.isArray(s.expenses) ? s.expenses : null;
       return {
         rate: rate > 0 ? Math.min(10000, Math.max(1, rate)) : 900,
         currency: s.currency === 'JPY' ? 'JPY' : 'KRW',
+        members: members,
         expenses: list ? list.filter(function(e){
           return e && typeof e.title === 'string' && isFinite(Number(e.amount)) && typeof e.date === 'string';
-        }).map(function(e){
-          return {
-            id: String(e.id || ('e'+Math.random().toString(36).slice(2))),
-            date: e.date,
-            title: e.title,
-            category: e.category || '기타',
-            amount: Math.abs(Number(e.amount)) || 0,
-            currency: e.currency === 'JPY' ? 'JPY' : 'KRW',
-            payer: e.payer === 'mate' ? 'mate' : 'me',
-            split: (e.split === 'me' || e.split === 'mate') ? e.split : 'equal',
-            memo: typeof e.memo === 'string' ? e.memo : '',
-            createdAt: Number(e.createdAt) || 0
-          };
-        }) : sampleExpenses()
+        }).map(function(e){ return normalizeExpense(e, ids); }) : sampleExpenses()
       };
     }catch(err){
       return base;
@@ -592,7 +745,10 @@ h1,h2,h3,p{margin:0}
   function save(){
     try{
       localStorage.setItem(STORE_KEY, JSON.stringify({
-        rate: state.rate, currency: state.currency, expenses: state.expenses
+        rate: state.rate,
+        currency: state.currency,
+        members: state.members,
+        expenses: state.expenses
       }));
     }catch(err){ /* storage full or blocked */ }
   }
@@ -600,9 +756,31 @@ h1,h2,h3,p{margin:0}
   var $ = function(sel, root){ return (root||document).querySelector(sel); };
   var $$ = function(sel, root){ return Array.prototype.slice.call((root||document).querySelectorAll(sel)); };
 
-  function icon(name){ return '<svg class="ic"><use href="#i-'+name+'"/></svg>'; }
+  function icon(name, cls){
+    return '<svg class="ic' + (cls ? ' ' + cls : '') + '"><use href="#i-' + name + '"/></svg>';
+  }
 
-  /* ---------------- money ---------------- */
+  /* ================= members ================= */
+  function memberIndex(id){
+    for(var i=0;i<state.members.length;i++) if(state.members[i].id === id) return i;
+    return -1;
+  }
+  function memberById(id){ var i = memberIndex(id); return i < 0 ? null : state.members[i]; }
+  function memberName(id){ var m = memberById(id); return m ? m.name : '동행'; }
+  function memberIds(){ return state.members.map(function(m){ return m.id; }); }
+  function paidCount(id){
+    return state.expenses.filter(function(e){ return e.payer === id; }).length;
+  }
+  function joinedCount(id){
+    return state.expenses.filter(function(e){ return e.payer !== id && e.splitWith.indexOf(id) >= 0; }).length;
+  }
+  function memberChipHTML(m, i, action){
+    return '<button class="member-chip" data-action="' + (action || 'editMember') + '" data-id="' + esc(m.id) + '" aria-label="' + esc(m.name) + ' 관리">' +
+      '<span class="m-av c' + (i % 5) + '">' + initial(m.name) + '</span>' +
+      '<span class="m-name">' + esc(m.name) + '</span>' + icon('pencil', 'm-pen') + '</button>';
+  }
+
+  /* ================= money ================= */
   function toKRW(e){
     return e.currency === 'JPY' ? e.amount * state.rate / 100 : e.amount;
   }
@@ -625,26 +803,51 @@ h1,h2,h3,p{margin:0}
     return state.currency === 'JPY' ? fmtNum(krw) + '원' : '¥' + fmtNum(fromKRW(krw,'JPY'));
   }
 
-  /* ---------------- calculations ---------------- */
+  /* ================= calculations ================= */
   function totalKRW(){ return state.expenses.reduce(function(a,e){ return a + toKRW(e); }, 0); }
-  function paidKRW(payer){
-    return state.expenses.reduce(function(a,e){ return e.payer === payer ? a + toKRW(e) : a; }, 0);
+  function paidOf(id){
+    return state.expenses.reduce(function(a,e){ return e.payer === id ? a + toKRW(e) : a; }, 0);
   }
-  function shareOf(e, who){
-    var krw = toKRW(e);
-    if(e.split === 'equal') return krw / 2;
-    if(e.split === 'me') return who === 'me' ? krw : 0;
-    return who === 'mate' ? krw : 0;
+  function shareOf(e, id){
+    if(e.splitWith.indexOf(id) < 0) return 0;
+    return toKRW(e) / e.splitWith.length;
   }
-  function burdenKRW(who){
-    return state.expenses.reduce(function(a,e){ return a + shareOf(e, who); }, 0);
+  function burdenOf(id){
+    return state.expenses.reduce(function(a,e){ return a + shareOf(e, id); }, 0);
   }
-  function splitLabel(e){
-    if(e.split === 'equal') return '반반';
-    return e.split === 'me' ? '내 부담' : '동행 부담';
+  function balanceOf(id){ return paidOf(id) - burdenOf(id); }
+
+  function transfers(){
+    var rows = state.members.map(function(m){
+      return { id:m.id, name:m.name, bal: balanceOf(m.id) };
+    }).filter(function(r){ return Math.abs(r.bal) >= 1; });
+    var creditors = rows.filter(function(r){ return r.bal > 0; })
+      .sort(function(a,b){ return b.bal - a.bal; });
+    var debtors = rows.filter(function(r){ return r.bal < 0; })
+      .sort(function(a,b){ return a.bal - b.bal; });
+    var out = [], ci = 0, di = 0, guard = 0;
+    while(ci < creditors.length && di < debtors.length && guard++ < 200){
+      var c = creditors[ci], d = debtors[di];
+      var amt = Math.min(c.bal, -d.bal);
+      if(amt >= 1){
+        out.push({ from:d.id, fromName:d.name, to:c.id, toName:c.name, amount:amt });
+      }
+      c.bal -= amt; d.bal += amt;
+      if(Math.abs(c.bal) < 1) ci++;
+      if(Math.abs(d.bal) < 1) di++;
+    }
+    return out;
   }
 
-  /* ---------------- home ---------------- */
+  function splitLabel(e){
+    var sw = e.splitWith || [];
+    var n = state.members.length;
+    if(sw.length >= n && n > 1) return n === 2 ? '반반' : '전체 1/' + n;
+    if(sw.length === 1) return memberName(sw[0]) + ' 부담';
+    return sw.length + '명 나눔';
+  }
+
+  /* ================= home ================= */
   function heroHTML(){
     return '' +
     '<div class="hero">' +
@@ -734,7 +937,7 @@ h1,h2,h3,p{margin:0}
         '<p class="place">' + icon('pin') + TRIP.place + '</p>' +
         '<div class="chips">' +
           '<span class="chip">' + icon('calendar') + TRIP.range + '</span>' +
-          '<span class="chip">' + icon('users') + TRIP.nights + ' · ' + TRIP.people + '명</span>' +
+          '<span class="chip">' + icon('users') + TRIP.nights + ' · ' + state.members.length + '명</span>' +
         '</div>' +
       '</div>' +
     '</div>';
@@ -746,11 +949,11 @@ h1,h2,h3,p{margin:0}
     var p = parts(krw);
     return '' +
     '<li class="row-item">' +
-      '<button class="row" data-action="edit" data-id="' + e.id + '" aria-label="' + esc(e.title) + ' 수정">' +
+      '<button class="row" data-action="edit" data-id="' + esc(e.id) + '" aria-label="' + esc(e.title) + ' 수정">' +
         '<span class="cat-ic cat-' + c.cls + '">' + icon(c.icon) + '</span>' +
         '<span class="row-main">' +
           '<span class="row-title">' + esc(e.title) + '</span>' +
-          '<span class="row-meta">' + esc(e.category) + ' · ' + PAYERS[e.payer] + ' 결제 · ' + splitLabel(e) + '</span>' +
+          '<span class="row-meta">' + esc(e.category) + ' · ' + esc(memberName(e.payer)) + ' 결제 · ' + esc(splitLabel(e)) + '</span>' +
         '</span>' +
         '<span class="row-amt">' +
           '<span class="money">' + p.num + '<i>' + p.unit + '</i></span>' +
@@ -760,11 +963,25 @@ h1,h2,h3,p{margin:0}
     '</li>';
   }
 
+  function payerCardsHTML(){
+    var n = state.members.length;
+    var cards = state.members.map(function(m, i){
+      var wide = (n % 2 === 1 && i === n - 1) ? ' wide' : '';
+      var label = (m.id === OWNER ? '내 결제' : m.name + ' 결제');
+      var cnt = paidCount(m.id);
+      return '<div class="payer-card' + wide + '">' +
+        '<div class="p-head"><span class="p-ic ' + AVCOL[i % AVCOL.length] + '">' + icon('wallet') + '</span>' +
+        '<span class="p-name">' + esc(label) + '</span></div>' +
+        '<p class="p-amount">' + moneyHTML(paidOf(m.id)) + '</p>' +
+        '<p class="p-meta">' + icon('users') + '결제 ' + cnt + '건</p>' +
+      '</div>';
+    }).join('');
+    return '<div class="payer-grid">' + cards + '</div>';
+  }
+
   function renderHome(){
     var total = totalKRW();
     var count = state.expenses.length;
-    var mine = state.expenses.filter(function(e){ return e.payer === 'me'; });
-    var mate = state.expenses.filter(function(e){ return e.payer === 'mate'; });
     var dayList = sortExpenses(state.expenses.filter(function(e){ return e.date === state.day; }));
     var dayTotal = dayList.reduce(function(a,e){ return a + toKRW(e); }, 0);
     var di = dayInfo(state.day);
@@ -787,23 +1004,12 @@ h1,h2,h3,p{margin:0}
       '<div class="total-left">' +
         '<div class="t-icon">' + icon('wallet') + '</div>' +
         '<p class="t-label">총 여행 경비</p>' +
-        '<p class="t-sub">전체 지출 ' + count + '건</p>' +
+        '<p class="t-sub">전체 지출 ' + count + '건 · ' + state.members.length + '명</p>' +
       '</div>' +
       '<div class="total-amount">' + moneyHTML(total) + '</div>' +
     '</div>';
 
-    html += '<div class="payer-grid">' +
-      '<div class="payer-card">' +
-        '<div class="p-head"><span class="p-ic blue">' + icon('wallet') + '</span>내 결제</div>' +
-        '<p class="p-amount">' + moneyHTML(paidKRW('me')) + '</p>' +
-        '<p class="p-meta">' + icon('users') + '1명 · 결제 ' + mine.length + '건</p>' +
-      '</div>' +
-      '<div class="payer-card">' +
-        '<div class="p-head"><span class="p-ic purple">' + icon('wallet') + '</span>동행 결제</div>' +
-        '<p class="p-amount">' + moneyHTML(paidKRW('mate')) + '</p>' +
-        '<p class="p-meta">' + icon('users') + '1명 · 결제 ' + mate.length + '건</p>' +
-      '</div>' +
-    '</div>';
+    html += payerCardsHTML();
 
     var strip = TRIP.days.map(function(d){
       var i = dayInfo(d);
@@ -832,7 +1038,7 @@ h1,h2,h3,p{margin:0}
     $('#view-home').innerHTML = html;
   }
 
-  /* ---------------- list ---------------- */
+  /* ================= list ================= */
   function renderList(){
     var total = totalKRW();
     var count = state.expenses.length;
@@ -845,7 +1051,7 @@ h1,h2,h3,p{margin:0}
 
     var html = '<div class="page-head">' +
       '<div>' +
-        '<p class="eyebrow">' + TRIP.range + ' · ' + TRIP.nights + '</p>' +
+        '<p class="eyebrow">' + TRIP.range + ' · ' + TRIP.nights + ' · ' + state.members.length + '명</p>' +
         '<h2 class="page-title">지출 내역</h2>' +
       '</div>' +
       '<div class="page-total">' + moneyHTML(total) + '<span>전체 ' + count + '건</span></div>' +
@@ -877,91 +1083,150 @@ h1,h2,h3,p{margin:0}
       });
     }
 
-    html += '<p class="foot-note">항목을 누르면 금액·결제자·정산 방식을 바로 고칠 수 있어요.</p>';
+    html += '<p class="foot-note">항목을 누르면 금액·결제자·정산 대상을 바로 고칠 수 있어요.</p>';
     $('#view-list').innerHTML = html;
   }
 
-  /* ---------------- settle ---------------- */
+  /* ================= settle ================= */
+  function memberPanelHTML(){
+    var chips = state.members.map(function(m, i){ return memberChipHTML(m, i); }).join('');
+    return '<div class="panel">' +
+      '<div class="panel-head">' +
+        '<h3><span class="ph-ic">' + icon('users') + '</span>함께 정산하는 사람</h3>' +
+        '<button class="link" data-action="addMember">+ 동행 추가</button>' +
+      '</div>' +
+      '<div class="member-list">' + chips +
+        '<button class="member-add" data-action="addMember">' + icon('plus') + '동행 추가</button>' +
+      '</div>' +
+      '<p class="hint">이름을 눌러 바꾸고, 필요 없는 동행은 삭제할 수 있어요. 지출을 적을 때도 바로 추가할 수 있어요.</p>' +
+    '</div>';
+  }
+
+  function settleCardHTML(tr){
+    var rateLine = '100엔 = ' + fmtNum(state.rate) + '원 기준';
+    if(!tr.length){
+      return '<div class="settle-card">' +
+        '<p class="s-label">SETTLEMENT</p>' +
+        '<p class="s-done">' + icon('check') + '정산할 금액이 없어요</p>' +
+        '<p class="s-sub">' + (state.expenses.length ? '이미 똑같이 나눠 낸 상태예요.' : '지출을 추가하면 자동으로 계산돼요.') + '</p>' +
+      '</div>';
+    }
+    if(tr.length === 1){
+      var t = tr[0];
+      var amt = Math.round(t.amount);
+      var p = parts(amt);
+      var other = state.currency === 'JPY' ? fmtNum(amt) + '원' : '¥' + fmtNum(fromKRW(amt, 'JPY'));
+      return '<div class="settle-card">' +
+        '<p class="s-label">SETTLEMENT</p>' +
+        '<div class="s-flow">' +
+          '<span class="avatar"><span class="av-name">' + esc(t.fromName) + '</span></span>' +
+          '<span class="s-arrow">' + icon('arrow-right') + '</span>' +
+          '<span class="avatar"><span class="av-name">' + esc(t.toName) + '</span></span>' +
+        '</div>' +
+        '<p class="s-claim">' + esc(t.toName) + '에게 보내면 정산 끝</p>' +
+        '<p class="s-amount">' + p.num + '<i>' + p.unit + '</i></p>' +
+        '<p class="s-sub">약 ' + other + ' · ' + rateLine + '</p>' +
+      '</div>';
+    }
+    var rowsHTML = tr.map(function(t){
+      var amt = Math.round(t.amount);
+      var p = parts(amt);
+      return '<div class="tr-row">' +
+        '<span class="avatar"><span class="av-name">' + esc(t.fromName) + '</span></span>' +
+        '<span class="s-arrow">' + icon('arrow-right') + '</span>' +
+        '<span class="avatar"><span class="av-name">' + esc(t.toName) + '</span></span>' +
+        '<span class="tr-amt">' + p.num + '<i>' + p.unit + '</i></span>' +
+      '</div>';
+    }).join('');
+    return '<div class="settle-card">' +
+      '<p class="s-label">SETTLEMENT</p>' +
+      '<p class="s-claim">' + tr.length + '번만 보내면 정산 끝</p>' +
+      '<div class="s-transfers">' + rowsHTML + '</div>' +
+      '<p class="s-sub">가장 적은 송금 횟수로 계산했어요 · ' + rateLine + '</p>' +
+    '</div>';
+  }
+
+  function peoplePanelHTML(){
+    var n = state.members.length;
+    var rows = state.members.map(function(m, i){
+      var paid = paidOf(m.id), bur = burdenOf(m.id), bal = paid - bur;
+      var cls = '', txt;
+      if(bal > 1){ cls = ' plus'; txt = '+' + moneyText(bal); }
+      else if(bal < -1){ cls = ' minus'; txt = '−' + moneyText(-bal); }
+      else { txt = '0원'; }
+      return '<li class="psum-row">' +
+        '<span class="psum-name"><span class="m-av c' + (i % 5) + '">' + initial(m.name) + '</span><span>' + esc(m.name) + '</span></span>' +
+        '<span class="psum-amt' + cls + '">' + txt +
+          '<small>낸 돈 ' + moneyText(paid) + ' · 부담 ' + moneyText(bur) + '</small></span>' +
+      '</li>';
+    }).join('');
+    return '<div class="panel">' +
+      '<div class="panel-head"><h3><span class="ph-ic">' + icon('users') + '</span>사람별 결산</h3>' +
+      '<span class="g-total">' + n + '명</span></div>' +
+      '<ul class="rows">' + rows + '</ul>' +
+      '<p class="hint">+는 받을 돈, −는 보낼 돈이에요.</p>' +
+    '</div>';
+  }
+
+  function splitItemsHTML(){
+    var items = sortExpenses(state.expenses);
+    var head = '<div class="panel">' +
+      '<div class="panel-head"><h3><span class="ph-ic">' + icon('swap') + '</span>항목별 부담</h3>' +
+      '<span class="g-total">' + items.length + '건</span></div>';
+    if(!items.length){
+      return head + '<div class="empty"><b>정산할 지출이 없어요</b>지출을 추가하면 자동으로 계산돼요.' +
+        '<br><button class="btn-mini" data-action="add">' + icon('plus') + '지출 추가</button></div></div>';
+    }
+    var rows = items.map(function(e){
+      var i = dayInfo(e.date);
+      var shares;
+      if(e.splitWith.length >= 3){
+        var nm = e.splitWith.map(function(id){ return memberName(id); }).join('·');
+        shares = '<b>' + esc(nm) + '</b><br>1인 ' + moneyText(toKRW(e) / e.splitWith.length);
+      }else{
+        shares = e.splitWith.map(function(id){
+          return '<span class="' + (id === OWNER ? 'me' : 'mate') + '"><b>' + esc(memberName(id)) + '</b> ' + moneyText(shareOf(e, id)) + '</span>';
+        }).join('<br>');
+      }
+      return '<li class="split-row">' +
+        '<div class="sr-main">' +
+          '<p>' + esc(e.title) + '</p>' +
+          '<span>' + i.m + '/' + i.d + ' · ' + esc(e.category) + ' · ' + esc(memberName(e.payer)) + ' 결제 · ' + esc(splitLabel(e)) + '</span>' +
+        '</div>' +
+        '<div class="sr-shares">' + shares + '</div>' +
+      '</li>';
+    }).join('');
+    return head + '<ul class="rows">' + rows + '</ul></div>';
+  }
+
   function renderSettle(){
     var total = totalKRW();
     var count = state.expenses.length;
-    var paidMe = paidKRW('me');
-    var paidMate = paidKRW('mate');
-    var burMe = burdenKRW('me');
-    var burMate = burdenKRW('mate');
-    var diff = paidMe - burMe;
-    var per = TRIP.people > 0 ? total / TRIP.people : total;
+    var n = state.members.length;
+    var per = n ? total / n : total;
+    var tr = transfers();
 
     var html = '<div class="page-head">' +
       '<div>' +
-        '<p class="eyebrow">' + TRIP.nights + ' · ' + TRIP.people + '명</p>' +
+        '<p class="eyebrow">' + TRIP.nights + ' · ' + n + '명</p>' +
         '<h2 class="page-title">동행 정산</h2>' +
       '</div>' +
       '<div class="page-total">' + moneyHTML(total) + '<span>전체 ' + count + '건</span></div>' +
     '</div>';
 
-    var settled = Math.abs(diff) < 100;
-    html += '<div class="settle-card">';
-    if(settled){
-      html += '<p class="s-label">SETTLEMENT</p>' +
-        '<p class="s-done">' + icon('check') + '정산할 금액이 없어요</p>' +
-        '<p class="s-sub">' + (Math.abs(diff) >= 1
-          ? '이미 똑같이 나눠 낸 상태예요. (반올림 차이 ' + fmtNum(Math.abs(diff)) + '원)'
-          : '이미 똑같이 나눠 낸 상태예요.') + '</p>';
-    }else{
-      var from = diff > 0 ? '동행' : '나';
-      var to = diff > 0 ? '나' : '동행';
-      var amt = Math.abs(diff);
-      var label = diff > 0 ? '동행이 나에게 보낼 금액' : '내가 동행에게 보낼 금액';
-      var jpy = fromKRW(amt, 'JPY');
-      html += '<p class="s-label">SETTLEMENT</p>' +
-        '<div class="s-flow">' +
-          '<span class="avatar">' + icon('users') + from + '</span>' +
-          '<span class="s-arrow">' + icon('arrow-right') + '</span>' +
-          '<span class="avatar">' + icon('users') + to + '</span>' +
-        '</div>' +
-        '<p class="s-claim">' + label + '</p>' +
-        '<p class="s-amount">' + parts(amt).num + '<i>' + parts(amt).unit + '</i></p>' +
-        '<p class="s-sub">약 ' + (state.currency === 'JPY' ? fmtNum(amt) + '원' : '¥' + fmtNum(jpy)) + ' · 100엔 = ' + fmtNum(state.rate) + '원 기준</p>';
-    }
-    html += '</div>';
+    html += memberPanelHTML();
+    html += settleCardHTML(tr);
 
     html += '<div class="mini-grid">' +
       '<div class="mini"><p>총 지출</p><b>' + moneyHTML(total) + '</b><span>' + count + '건</span></div>' +
-      '<div class="mini"><p>1인당 부담액</p><b>' + moneyHTML(per) + '</b><span>' + TRIP.people + '명 기준</span></div>' +
-      '<div class="mini"><p>내가 낸 돈</p><b>' + moneyHTML(paidMe) + '</b><span>내 부담 ' + moneyText(burMe) + '</span></div>' +
-      '<div class="mini"><p>동행이 낸 돈</p><b>' + moneyHTML(paidMate) + '</b><span>동행 부담 ' + moneyText(burMate) + '</span></div>' +
+      '<div class="mini"><p>1인 평균</p><b>' + moneyHTML(per) + '</b><span>' + n + '명 기준</span></div>' +
     '</div>';
 
-    var items = sortExpenses(state.expenses);
-    html += '<div class="panel">' +
-      '<div class="panel-head">' +
-        '<h3><span class="ph-ic">' + icon('swap') + '</span>항목별 부담</h3>' +
-        '<span class="g-total">' + items.length + '건</span>' +
-      '</div>';
-    if(!items.length){
-      html += '<div class="empty"><b>정산할 지출이 없어요</b>지출을 추가하면 자동으로 계산돼요.' +
-        '<br><button class="btn-mini" data-action="add">' + icon('plus') + '지출 추가</button></div>';
-    }else{
-      html += '<ul class="rows">' + items.map(function(e){
-        var i = dayInfo(e.date);
-        var my = shareOf(e, 'me');
-        var mt = shareOf(e, 'mate');
-        return '<li class="split-row">' +
-          '<div class="sr-main">' +
-            '<p>' + esc(e.title) + '</p>' +
-            '<span>' + i.m + '/' + i.d + ' · ' + esc(e.category) + ' · ' + PAYERS[e.payer] + ' 결제 · ' + splitLabel(e) + '</span>' +
-          '</div>' +
-          '<div class="sr-shares">' +
-            '<span class="me"><b>나</b> ' + moneyText(my) + '</span><br>' +
-            '<span class="mate"><b>동행</b> ' + moneyText(mt) + '</span>' +
-          '</div>' +
-        '</li>';
-      }).join('') + '</ul>';
-    }
-    html += '</div>';
+    html += peoplePanelHTML();
+    html += splitItemsHTML();
 
-    html += '<p class="foot-note">반올림한 금액이라 1원 정도 차이가 날 수 있어요.<br>환율은 오른쪽 위 설정에서 바꿀 수 있어요.</p>';
+    html += '<p class="foot-note">반올림한 금액이라 1~2원 차이가 날 수 있어요.<br>환율은 여행 홈 오른쪽 위 설정에서 바꿀 수 있어요.</p>';
+
     $('#view-settle').innerHTML = html;
   }
 
@@ -977,26 +1242,51 @@ h1,h2,h3,p{margin:0}
     });
   }
 
+  function renderSettingsMembers(){
+    var box = $('#settingsMembers');
+    if(box){
+      box.innerHTML = state.members.map(function(m, i){ return memberChipHTML(m, i); }).join('');
+    }
+    var cnt = $('#settingsMemberCount');
+    if(cnt) cnt.textContent = state.members.length + '명';
+  }
+
   function renderAll(){
     renderHome();
     renderList();
     renderSettle();
     renderTabs();
+    renderSettingsMembers();
   }
 
-  /* ---------------- editor ---------------- */
+  /* ================= editor ================= */
   var draft = null;
   var editingId = null;
   var confirmCb = null;
+  var editMemberId = null;
 
   function dayChipLabel(d){
     var i = dayInfo(d);
     return i.m + '/' + i.d + ' (' + i.wd + ')';
   }
 
+  function splitChipsHTML(){
+    var d = draft;
+    var n = state.members.length;
+    var all = d.splitWith.length >= n;
+    var html = '<button class="sel-chip sel-all ' + (all ? 'active' : '') + '" data-action="splitAll">' +
+      icon('check') + '전체 1/' + n + '</button>';
+    html += state.members.map(function(m){
+      var on = d.splitWith.indexOf(m.id) >= 0;
+      return '<button class="sel-chip ' + (on ? 'active' : '') + '" data-action="splitToggle" data-id="' + esc(m.id) + '">' +
+        icon('check') + esc(m.name) + '</button>';
+    }).join('');
+    return html;
+  }
+
   function editorHTML(){
     var d = draft;
-    var today = dayInfo(d.date);
+    var n = state.members.length;
     return '' +
     '<div class="field">' +
       '<p class="lbl">날짜</p>' +
@@ -1027,24 +1317,30 @@ h1,h2,h3,p{margin:0}
       '<p class="hint" id="amountHint"></p>' +
     '</div>' +
     '<div class="field">' +
-      '<p class="lbl">결제자</p>' +
-      '<div class="seg">' +
-        '<button class="seg-btn ' + (d.payer === 'me' ? 'active' : '') + '" data-group="payer" data-value="me">' + icon('users') + '나</button>' +
-        '<button class="seg-btn ' + (d.payer === 'mate' ? 'active' : '') + '" data-group="payer" data-value="mate">' + icon('users') + '동행</button>' +
+      '<div class="lbl-row">' +
+        '<p class="lbl">결제자</p>' +
+        '<button class="mini-add" data-action="toggleMemberAdd">' + icon('plus') + '동행 추가</button>' +
+      '</div>' +
+      '<div class="seg' + (n > 2 ? ' wrap' : '') + '">' + state.members.map(function(m){
+        return '<button class="seg-btn ' + (d.payer === m.id ? 'active' : '') + '" data-group="payer" data-value="' + esc(m.id) + '">' +
+          icon('users') + '<span>' + esc(m.name) + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="inline-add" id="memberAddRow" hidden>' +
+        '<input id="fInlineName" class="input" type="text" maxlength="12" placeholder="새 동행 이름 (예: 친구)" autocomplete="off">' +
+        '<button class="btn-mini" data-action="addMemberInline">추가</button>' +
       '</div>' +
     '</div>' +
     '<div class="field">' +
-      '<p class="lbl">정산 방식</p>' +
-      '<div class="seg">' +
-        '<button class="seg-btn ' + (d.split === 'equal' ? 'active' : '') + '" data-group="split" data-value="equal">1/N 반반</button>' +
-        '<button class="seg-btn ' + (d.split === 'me' ? 'active' : '') + '" data-group="split" data-value="me">나만 부담</button>' +
-        '<button class="seg-btn ' + (d.split === 'mate' ? 'active' : '') + '" data-group="split" data-value="mate">동행만 부담</button>' +
+      '<div class="lbl-row">' +
+        '<p class="lbl">정산 대상 <span class="opt">' + n + '명 중 나눔</span></p>' +
+        '<button class="mini-add" data-action="toggleMemberAdd">' + icon('plus') + '동행 추가</button>' +
       '</div>' +
+      '<div class="sel-chips" id="splitChips">' + splitChipsHTML() + '</div>' +
       '<p class="hint" id="splitHint"></p>' +
     '</div>' +
     '<div class="field">' +
       '<p class="lbl">메모 <span class="opt">선택</span></p>' +
-      '<input id="fMemo" class="input" type="text" maxlength="80" placeholder="예) 조식 포함" value="' + esc(d.memo || '') + '">' +
+      '<input id="fMemo" class="input" type="text" maxlength="80" placeholder="예) 렌터카 4명 (1/N)" value="' + esc(d.memo || '') + '">' +
     '</div>' +
     '<div class="sheet-foot"><button class="btn-primary" data-action="saveExpense">' + (editingId ? '수정 완료' : '저장') + '</button></div>';
   }
@@ -1054,21 +1350,39 @@ h1,h2,h3,p{margin:0}
     var krw = draft.currency === 'JPY' ? draft.amount * state.rate / 100 : draft.amount;
     var ah = $('#amountHint');
     var sh = $('#splitHint');
+    var ids = draft.splitWith || [];
+    var cnt = Math.max(1, ids.length);
     if(ah){
       if(!draft.amount){
         ah.innerHTML = '100엔 = <b>' + fmtNum(state.rate) + '원</b> 기준으로 자동 환산돼요.';
       }else{
         var other = draft.currency === 'KRW' ? '¥' + fmtNum(krw * 100 / state.rate) : fmtNum(krw) + '원';
-        ah.innerHTML = other + ' 환산 · ' + (draft.split === 'equal'
-          ? '반반이면 각 <b>' + fmtNum(krw / 2) + '원</b>'
-          : draft.split === 'me' ? '내 부담 <b>' + fmtNum(krw) + '원</b>' : '동행 부담 <b>' + fmtNum(krw) + '원</b>');
+        ah.innerHTML = other + ' 환산 · ' + (cnt > 1
+          ? cnt + '명이 나눠 1인 <b>' + fmtNum(krw / cnt) + '원</b>'
+          : '<b>' + fmtNum(krw) + '원</b> 한 명이 부담');
       }
     }
     if(sh){
-      sh.textContent = draft.split === 'equal' ? '두 명이 반씩 부담해요.'
-        : draft.split === 'me' ? '내가 전부 부담하고 정산에는 안 잡혀요.'
-        : '동행이 전부 부담해요.';
+      if(cnt === 1){
+        sh.textContent = memberName(ids[0]) + ' 혼자 부담이라 정산에 안 잡혀요.';
+      }else if(cnt >= state.members.length){
+        sh.textContent = '등록된 ' + state.members.length + '명이 똑같이 나눠요.';
+      }else{
+        sh.textContent = ids.map(memberName).join('·') + ' ' + cnt + '명이 똑같이 나눠요.';
+      }
     }
+    syncSplitChips();
+  }
+
+  function syncSplitChips(){
+    var box = $('#splitChips');
+    if(!box || !draft) return;
+    var all = draft.splitWith.length >= state.members.length;
+    var allBtn = $('[data-action="splitAll"]', box);
+    if(allBtn) allBtn.classList.toggle('active', all);
+    $$('[data-action="splitToggle"]', box).forEach(function(b){
+      b.classList.toggle('active', draft.splitWith.indexOf(b.dataset.id) >= 0);
+    });
   }
 
   function bindEditor(){
@@ -1077,11 +1391,11 @@ h1,h2,h3,p{margin:0}
     var memo = $('#fMemo', body);
     var amount = $('#fAmount', body);
 
-    title.addEventListener('input', function(e){ draft.title = e.target.value; });
-    memo.addEventListener('input', function(e){ draft.memo = e.target.value; });
-    amount.addEventListener('input', function(e){
+    if(title) title.addEventListener('input', function(e){ draft.title = e.target.value; });
+    if(memo) memo.addEventListener('input', function(e){ draft.memo = e.target.value; });
+    if(amount) amount.addEventListener('input', function(e){
       var el = e.target;
-      var before = (el.value.slice(0, el.selectionStart) .replace(/[^0-9]/g,'')).length;
+      var before = (el.value.slice(0, el.selectionStart).replace(/[^0-9]/g,'')).length;
       var digits = el.value.replace(/[^0-9]/g,'').slice(0, 9);
       var n = digits ? parseInt(digits, 10) : 0;
       draft.amount = n;
@@ -1096,6 +1410,13 @@ h1,h2,h3,p{margin:0}
       try{ el.setSelectionRange(idx, idx); }catch(err){}
       updateHints();
     });
+
+    var inline = $('#fInlineName', body);
+    if(inline){
+      inline.addEventListener('keydown', function(e){
+        if(e.key === 'Enter'){ e.preventDefault(); addMemberInline(); }
+      });
+    }
 
     $$('[data-group]', body).forEach(function(btn){
       btn.addEventListener('click', function(){
@@ -1123,12 +1444,12 @@ h1,h2,h3,p{margin:0}
     var e = id ? state.expenses.filter(function(x){ return x.id === id; })[0] : null;
     editingId = e ? e.id : null;
     draft = e ? {
-      date:e.date, title:e.title, category:e.category, amount:e.amount,
-      currency:e.currency, payer:e.payer, split:e.split, memo:e.memo || ''
+      date: e.date, title: e.title, category: e.category, amount: e.amount,
+      currency: e.currency, payer: e.payer, splitWith: e.splitWith.slice(), memo: e.memo || ''
     } : {
-      date: state.day, title:'', category:'교통', amount:0,
+      date: state.day, title: '', category: '교통', amount: 0,
       currency: state.currency === 'JPY' ? 'JPY' : 'KRW',
-      payer:'me', split:'equal', memo:''
+      payer: OWNER, splitWith: memberIds(), memo: ''
     };
     renderEditor();
     openSheet('editor');
@@ -1151,18 +1472,22 @@ h1,h2,h3,p{margin:0}
       var a = $('#fAmount'); if(a) a.focus();
       return;
     }
+    var ids = memberIds();
+    var payer = ids.indexOf(draft.payer) >= 0 ? draft.payer : OWNER;
+    var sw = ids.filter(function(id){ return draft.splitWith.indexOf(id) >= 0; });
+    if(!sw.length) sw = [payer];
     var wasEdit = !!editingId;
     var payload = {
       date: draft.date, title: title, category: draft.category,
       amount: Math.round(draft.amount), currency: draft.currency,
-      payer: draft.payer, split: draft.split, memo: (draft.memo || '').trim()
+      payer: payer, splitWith: sw, memo: (draft.memo || '').trim()
     };
     if(wasEdit){
       state.expenses = state.expenses.map(function(e){
         return e.id === editingId ? Object.assign({}, e, payload) : e;
       });
     }else{
-      payload.id = 'e' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+      payload.id = uid('e');
       payload.createdAt = Date.now();
       state.expenses.push(payload);
     }
@@ -1192,12 +1517,13 @@ h1,h2,h3,p{margin:0}
 
   function askReset(){
     openConfirm({
-      title: '초기 데이터로 되돌릴까요?',
-      body: '지금까지 적은 지출이 모두 사라지고 처음 3건, 환율 900원으로 돌아가요.',
+      title: '처음 상태로 되돌릴까요?',
+      body: '지금까지 적은 지출이 모두 사라지고, 동행 4명과 예시 지출 3건, 환율 900원으로 돌아가요.',
       ok: '되돌리기',
       cb: function(){
         state.rate = 900;
         state.currency = 'KRW';
+        state.members = defaultMembers();
         state.expenses = sampleExpenses();
         state.filter = '전체';
         state.day = TRIP.days[0];
@@ -1211,7 +1537,136 @@ h1,h2,h3,p{margin:0}
     });
   }
 
-  /* ---------------- sheets ---------------- */
+  /* ================= member sheet ================= */
+  function openMemberSheet(id){
+    editMemberId = id || null;
+    var m = id ? memberById(id) : null;
+    var isOwner = !!(m && m.id === OWNER);
+    $('#memberTitle').textContent = m ? (isOwner ? '내 이름 바꾸기' : '동행 이름 바꾸기') : '동행 추가';
+    $('#fMemberName').value = m ? m.name : '';
+    var del = $('#btnMemberDelete');
+    del.hidden = !m || isOwner || state.members.length <= 1;
+    $('#btnMemberSave').textContent = m ? '저장' : '추가';
+    var wrap = $('#memberIncludeWrap');
+    wrap.hidden = !!m;
+    if(m){
+      var paid = paidCount(m.id), joined = joinedCount(m.id);
+      var msg;
+      if(isOwner) msg = '이 장부의 주인이라 이름은 바꿀 수 있지만 삭제는 안 돼요.';
+      else if(paid) msg = '결제한 지출 ' + paid + '건이 있어요. 삭제하면 그 지출도 함께 사라져요.';
+      else if(joined) msg = '다른 지출 ' + joined + '건에 함께 나누는 중이에요. 삭제하면 그 지출에서 빠져요.';
+      else msg = '지출에 연결된 게 없어서 바로 삭제할 수 있어요.';
+      $('#memberHint').textContent = msg;
+    }else{
+      $('#memberHint').textContent = '이름은 12자까지, 예) 친구 · 형 · 동생. 추가하면 이 지출에도 바로 포함돼요.';
+    }
+    openSheet('member');
+    setTimeout(function(){
+      var el = $('#fMemberName');
+      if(el && !m) el.focus();
+    }, 320);
+  }
+
+  function saveMember(){
+    var name = cleanName($('#fMemberName').value);
+    if(!name){
+      toast('이름을 적어주세요');
+      var f = $('#fMemberName'); if(f) f.focus();
+      return;
+    }
+    var dup = state.members.some(function(m){ return m.name === name && m.id !== editMemberId; });
+    if(dup){
+      toast('같은 이름이 이미 있어요');
+      return;
+    }
+    if(editMemberId){
+      state.members = state.members.map(function(m){
+        return m.id === editMemberId ? { id: m.id, name: name } : m;
+      });
+      save();
+      renderAll();
+      closeSheet($('#member'));
+      toast('이름을 바꿨어요');
+    }else{
+      var prevCount = state.members.length;
+      var includeAll = $('#chkIncludeAll') && $('#chkIncludeAll').checked;
+      var newM = { id: uid('m'), name: name };
+      state.members.push(newM);
+      if(includeAll){
+        state.expenses = state.expenses.map(function(e){
+          if(e.splitWith.length === prevCount){
+            return Object.assign({}, e, { splitWith: e.splitWith.concat([newM.id]) });
+          }
+          return e;
+        });
+      }
+      save();
+      renderAll();
+      closeSheet($('#member'));
+      toast('‘' + name + '’ 동행을 추가했어요');
+    }
+  }
+
+  function askDeleteMember(){
+    var m = editMemberId ? memberById(editMemberId) : null;
+    if(!m || m.id === OWNER || state.members.length <= 1) return;
+    var paid = paidCount(m.id), joined = joinedCount(m.id);
+    var body = '';
+    if(paid) body += '결제한 지출 ' + paid + '건도 장부에서 함께 사라져요. ';
+    if(joined) body += '다른 지출 ' + joined + '건에서는 빠지고 남은 사람끼리 다시 나눠요. ';
+    if(!body) body = '이 동행을 정산에서 뺄까요?';
+    openConfirm({
+      title: '‘' + m.name + '’ 동행을 삭제할까요?',
+      body: body,
+      ok: '삭제',
+      cb: function(){
+        state.expenses = state.expenses.filter(function(e){ return e.payer !== m.id; }).map(function(e){
+          if(e.splitWith.indexOf(m.id) < 0) return e;
+          var sw = e.splitWith.filter(function(id){ return id !== m.id; });
+          return Object.assign({}, e, { splitWith: sw.length ? sw : [e.payer] });
+        });
+        state.members = state.members.filter(function(x){ return x.id !== m.id; });
+        save();
+        renderAll();
+        closeConfirm();
+        closeSheet($('#member'));
+        toast('동행을 삭제했어요');
+      }
+    });
+  }
+
+  /* inline add inside the expense editor */
+  function addMemberInline(){
+    var input = $('#fInlineName');
+    var name = cleanName(input ? input.value : '');
+    if(!name){
+      toast('이름을 적어주세요');
+      if(input) input.focus();
+      return;
+    }
+    var dup = state.members.some(function(m){ return m.name === name; });
+    if(dup){
+      toast('같은 이름이 이미 있어요');
+      if(input){ input.value = ''; input.focus(); }
+      return;
+    }
+    var m = { id: uid('m'), name: name };
+    state.members.push(m);
+    if(draft){
+      draft.splitWith = memberIds().filter(function(id){ return draft.splitWith.indexOf(id) >= 0 || id === m.id; });
+      if(!draft.splitWith.length) draft.splitWith = memberIds();
+    }
+    save();
+    renderAll();
+    renderEditor();
+    toast('‘' + name + '’ 동행을 추가하고 이 지출에 포함했어요');
+    setTimeout(function(){
+      var a = $('#fAmount');
+      if(a && !draft.amount) a.focus();
+    }, 120);
+  }
+
+  /* ================= sheets ================= */
   function openSheet(id){
     var w = document.getElementById(id);
     if(!w) return;
@@ -1224,6 +1679,7 @@ h1,h2,h3,p{margin:0}
     w.classList.remove('open');
     w.setAttribute('aria-hidden','true');
     if(w.id === 'editor'){ editingId = null; draft = null; }
+    if(w.id === 'member'){ editMemberId = null; }
     if(!$('.sheet-wrap.open')) document.body.classList.remove('locked');
   }
   function openConfirm(o){
@@ -1244,10 +1700,10 @@ h1,h2,h3,p{margin:0}
     el.textContent = msg;
     el.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 1900);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2100);
   }
 
-  /* ---------------- events ---------------- */
+  /* ================= events ================= */
   document.addEventListener('click', function(ev){
     var t = ev.target.closest('[data-action]');
     if(!t) return;
@@ -1286,6 +1742,7 @@ h1,h2,h3,p{margin:0}
         break;
       case 'settings':
         $('#fRate').value = fmtNum(state.rate);
+        renderSettingsMembers();
         openSheet('settings');
         break;
       case 'closeSheet':
@@ -1302,6 +1759,52 @@ h1,h2,h3,p{margin:0}
         break;
       case 'askReset':
         askReset();
+        break;
+      case 'addMember':
+        if(!draft) openMemberSheet(null);
+        break;
+      case 'editMember':
+        openMemberSheet(id);
+        break;
+      case 'saveMember':
+        saveMember();
+        break;
+      case 'askDeleteMember':
+        askDeleteMember();
+        break;
+      case 'toggleMemberAdd':
+        var row = $('#memberAddRow');
+        if(!row) break;
+        row.hidden = !row.hidden;
+        if(!row.hidden){
+          var f = $('#fInlineName');
+          if(f){ f.focus(); }
+          row.scrollIntoView({ block:'nearest' });
+        }
+        break;
+      case 'addMemberInline':
+        addMemberInline();
+        break;
+      case 'splitAll':
+        if(!draft) break;
+        draft.splitWith = memberIds();
+        updateHints();
+        break;
+      case 'splitToggle':
+        if(!draft) break;
+        var mid = t.dataset.id;
+        var at = draft.splitWith.indexOf(mid);
+        if(at >= 0){
+          if(draft.splitWith.length === 1){
+            toast('최소 한 명은 부담해야 해요');
+            break;
+          }
+          draft.splitWith.splice(at, 1);
+        }else{
+          draft.splitWith.push(mid);
+        }
+        draft.splitWith = memberIds().filter(function(x){ return draft.splitWith.indexOf(x) >= 0; });
+        updateHints();
         break;
     }
   });
