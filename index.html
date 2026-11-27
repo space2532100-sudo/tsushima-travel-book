@@ -398,7 +398,7 @@ h1,h2,h3,p{margin:0}
   white-space:nowrap;color:#3a423d}
 .psum-amt.plus{color:#1f5a44}
 .psum-amt.minus{color:#b4472f}
-.psum-amt small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;color:#9aa19b}
+.psum-amt small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;color:#9aa19b;white-space:normal}
 .lbl-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .lbl-row .lbl{margin-bottom:0}
 .mini-add{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 9px;border-radius:9px;
@@ -1181,8 +1181,7 @@ h1,h2,h3,p{margin:0}
       var i = dayInfo(e.date);
       var shares;
       if(e.splitWith.length >= 3){
-        var nm = e.splitWith.map(function(id){ return memberName(id); }).join('·');
-        shares = '<b>' + esc(nm) + '</b><br>1인 ' + moneyText(toKRW(e) / e.splitWith.length);
+        shares = '<b>' + e.splitWith.length + '명 함께</b><br>1인 ' + moneyText(toKRW(e) / e.splitWith.length);
       }else{
         shares = e.splitWith.map(function(id){
           return '<span class="' + (id === OWNER ? 'me' : 'mate') + '"><b>' + esc(memberName(id)) + '</b> ' + moneyText(shareOf(e, id)) + '</span>';
