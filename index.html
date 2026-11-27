@@ -614,6 +614,19 @@ h1,h2,h3,p{margin:0}
     ];
   }
 
+  function legacyMembers(){
+    var base = defaultMembers();
+    base[1] = { id:'mate', name:'동행 1' };
+    return base;
+  }
+
+  function legacyPair(ids){
+    var pair = [];
+    if(ids.indexOf(OWNER) >= 0) pair.push(OWNER);
+    if(ids.indexOf('mate') >= 0) pair.push('mate');
+    return pair.length ? pair : ids.slice();
+  }
+
   function sampleExpenses(){
     return [
       { id:'s1', date:'2026-12-06', title:'팬스타 쓰시마링크호 왕복', category:'교통',
@@ -695,7 +708,7 @@ h1,h2,h3,p{margin:0}
       sw = ids.indexOf('mate') >= 0 ? ['mate'] : [payer];
     }else{
       /* legacy 'equal' — the two original travellers */
-      sw = ids.slice();
+      sw = legacyPair(ids);
     }
     if(!sw.length) sw = [payer];
     return {
@@ -720,8 +733,7 @@ h1,h2,h3,p{margin:0}
       var s = JSON.parse(raw);
       var rate = Number(s.rate);
       /* legacy 2-person save (no members list) stays as 나 + 동행 1 */
-      var members = Array.isArray(s.members) ? sanitizeMembers(s.members)
-        : [{ id: OWNER, name: '나' }, { id: 'mate', name: '동행 1' }];
+      var members = Array.isArray(s.members) ? sanitizeMembers(s.members) : legacyMembers();
       var ids = members.map(function(m){ return m.id; });
       var list = Array.isArray(s.expenses) ? s.expenses : null;
       return {
