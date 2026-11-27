@@ -1331,7 +1331,7 @@ h1,h2,h3,p{margin:0}
     '</div>' +
     '<div class="field">' +
       '<div class="lbl-row">' +
-        '<p class="lbl">정산 대상 <span class="opt">' + n + '명 중 나눔</span></p>' +
+        '<p class="lbl">정산 대상 <span class="opt" id="splitCount">' + d.splitWith.length + '/' + n + '명</span></p>' +
         '<button class="mini-add" data-action="toggleMemberAdd">' + icon('plus') + '동행 추가</button>' +
       '</div>' +
       '<div class="sel-chips" id="splitChips">' + splitChipsHTML() + '</div>' +
@@ -1382,6 +1382,8 @@ h1,h2,h3,p{margin:0}
     $$('[data-action="splitToggle"]', box).forEach(function(b){
       b.classList.toggle('active', draft.splitWith.indexOf(b.dataset.id) >= 0);
     });
+    var cnt = $('#splitCount');
+    if(cnt) cnt.textContent = draft.splitWith.length + '/' + state.members.length + '명';
   }
 
   function bindEditor(){
@@ -1557,7 +1559,7 @@ h1,h2,h3,p{margin:0}
       else msg = '지출에 연결된 게 없어서 바로 삭제할 수 있어요.';
       $('#memberHint').textContent = msg;
     }else{
-      $('#memberHint').textContent = '이름은 12자까지, 예) 친구 · 형 · 동생. 추가하면 이 지출에도 바로 포함돼요.';
+      $('#memberHint').textContent = '이름은 12자까지, 예) 친구 · 형 · 동생. 추가하면 여행 홈과 정산에 바로 반영돼요.';
     }
     openSheet('member');
     setTimeout(function(){
